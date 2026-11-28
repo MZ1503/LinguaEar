@@ -82,6 +82,7 @@ function RootStack() {
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
         <Stack.Screen name="history" options={{ title: 'Saved phrases', headerBackTitle: 'Back' }} />
+        <Stack.Screen name="insights" options={{ title: 'My progress', headerBackTitle: 'Back' }} />
       </Stack.Protected>
       {/* Account and plan screens stay reachable after the trial ends; the paywall comes first. */}
       <Stack.Protected guard={signedIn && verified && onboarded} redirectTo={home}>

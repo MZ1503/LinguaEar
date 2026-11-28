@@ -114,6 +114,11 @@ export function ProfileScreen() {
             <Text style={styles.rowText}>Settings</Text>
             <Ionicons name="chevron-forward" size={18} color={colors.muted} />
           </TouchableOpacity>
+          <TouchableOpacity style={[styles.row, styles.rowDivider]} onPress={() => router.push('/insights')} activeOpacity={0.7} accessibilityRole="button" accessibilityLabel="My progress">
+            <Ionicons name="stats-chart-outline" size={22} color={colors.accent} />
+            <Text style={styles.rowText}>My progress</Text>
+            <Ionicons name="chevron-forward" size={18} color={colors.muted} />
+          </TouchableOpacity>
         </View>
 
         <TouchableOpacity style={styles.logout} onPress={confirmLogout} activeOpacity={0.8}>
