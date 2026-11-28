@@ -4,6 +4,11 @@
  * Run with: npx jest src/features/insights/__tests__/insightsEngine.test.ts
  */
 
+/* eslint-disable @typescript-eslint/no-explicit-any */
+declare const test: any;
+declare const expect: any;
+/* eslint-enable @typescript-eslint/no-explicit-any */
+
 import { computeInsights } from '../insightsEngine';
 import type { SavedAnalysis } from '@/src/features/history/historyTypes';
 
