@@ -4,13 +4,27 @@
  * Run with: npx jest src/features/insights/__tests__/insightsEngine.test.ts
  */
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
-declare const test: any;
-declare const expect: any;
-/* eslint-enable @typescript-eslint/no-explicit-any */
-
 import { computeInsights } from '../insightsEngine';
 import type { SavedAnalysis } from '@/src/features/history/historyTypes';
+
+/* The project tsconfig excludes __tests__ dirs, so @types/jest globals are not
+   automatically visible. Declare them explicitly — identical pattern to the
+   existing offlineAndParsers.test.ts. */
+declare const test: (name: string, fn: () => void) => void;
+declare const expect: (value: unknown) => {
+  toBe: (expected: unknown) => void;
+  toBeNull: () => void;
+  toBeCloseTo: (expected: number) => void;
+  toBeLessThan: (expected: number) => void;
+  toHaveLength: (expected: number) => void;
+  toContain: (expected: unknown) => void;
+  toBeDefined: () => void;
+  toBeUndefined: () => void;
+  not: {
+    toThrow: () => void;
+    toBe: (expected: unknown) => void;
+  };
+};
 
 // ---------------------------------------------------------------------------
 // Helpers for building minimal SavedAnalysis objects

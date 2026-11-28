@@ -9,7 +9,7 @@
  *   - Minimum scored phrases per gender to identify weakest:  3
  */
 
-import { parseGender, GENDERS } from '@/src/shared/german/gender';
+import { parseGender } from '@/src/shared/german/gender';
 import type { Gender } from '@/src/shared/german/gender';
 import type { SavedAnalysis } from '@/src/features/history/historyTypes';
 import type {

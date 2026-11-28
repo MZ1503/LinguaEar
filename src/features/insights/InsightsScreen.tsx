@@ -10,12 +10,12 @@ import {
   View,
 } from 'react-native';
 
-import { GENDER_COLORS, GENDERS } from '@/src/shared/german/gender';
+import { GENDER_COLORS } from '@/src/shared/german/gender';
 import type { Gender } from '@/src/shared/german/gender';
 import type { Palette } from '@/src/shared/theme/brand';
 import { useTheme } from '@/src/shared/theme/useTheme';
 import { Section } from '@/src/shared/ui/Section';
-import type { GenderStats, Insights, ScoreBucket, TopicStats, TrendLabel } from './insightsTypes';
+import type { GenderStats, Insights, ScoreBucket, TrendLabel } from './insightsTypes';
 import { useInsights } from './useInsights';
 
 // ---------------------------------------------------------------------------
